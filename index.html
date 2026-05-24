@@ -1,0 +1,483 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Загородный клуб отдыха «Ближняя Дача» — комфортные номера, ресторан, банный комплекс, прогулки на яхте. Идеальный отдых в 30 минутах от города."
+    />
+    <meta name="theme-color" content="#adc178" />
+    <title>Ближняя Дача — загородный клуб отдыха</title>
+
+    <link
+      rel="icon"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='20' fill='%23adc178'/%3E%3Ctext x='50' y='62' font-family='Georgia,serif' font-size='42' font-weight='700' fill='white' text-anchor='middle'%3EБД%3C/text%3E%3C/svg%3E"
+    />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Lora:wght@500;600;700&family=Montserrat:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="css/reset.css" />
+    <link rel="stylesheet" href="css/variables.css" />
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/header.css" />
+    <link rel="stylesheet" href="css/footer.css" />
+    <link rel="stylesheet" href="css/catalog.css" />
+    <link rel="stylesheet" href="css/adaptive.css" />
+  </head>
+  <body>
+    <header class="header header--over-hero">
+      <div class="container header__inner">
+        <a href="index.html" class="logo" aria-label="На главную">
+          <span class="logo__mark">БД</span>
+          <span class="logo__title">
+            Ближняя Дача
+            <span class="logo__sub">Загородный клуб отдыха</span>
+          </span>
+        </a>
+
+        <nav class="nav" aria-label="Основное меню">
+          <ul class="nav__list">
+            <li><a class="nav__link" href="index.html">Главная</a></li>
+            <li><a class="nav__link" href="rooms.html">Номера</a></li>
+            <li><a class="nav__link" href="services.html">Услуги</a></li>
+            <li><a class="nav__link" href="contacts.html">Контакты</a></li>
+          </ul>
+          <a class="nav__phone" href="tel:+74951234567">+7 (495) 123-45-67</a>
+        </nav>
+
+        <button
+          class="burger"
+          type="button"
+          aria-label="Открыть меню"
+          aria-expanded="false"
+        >
+          <span class="burger__line"></span>
+          <span class="burger__line"></span>
+          <span class="burger__line"></span>
+        </button>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero hero--home">
+        <div class="hero__content">
+          <h1 class="hero__title">
+            Природа, тишина и комфорт в 30 минутах от города
+          </h1>
+          <p class="hero__subtitle">
+            «Ближняя Дача» — место, где каждый найдёт свой отдых: уютные номера,
+            банный комплекс, прогулки на яхте и кухня по домашним рецептам.
+          </p>
+          <div class="hero__actions">
+            <a class="btn btn--primary" href="rooms.html">Выбрать номер</a>
+            <a class="btn btn--outline" href="services.html">Наши услуги</a>
+          </div>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container">
+          <div class="section__header">
+            <h2 class="section__title">Почему выбирают нас</h2>
+            <p class="section__subtitle">
+              Четыре причины, по которым гости возвращаются к нам снова и снова
+            </p>
+          </div>
+
+          <div class="features">
+            <article class="feature">
+              <div class="feature__icon" aria-hidden="true">
+                <img src="assets/images/icons/forest-ico.svg" alt="" />
+              </div>
+              <h3 class="feature__title">Лес и озеро</h3>
+              <p class="feature__text">
+                12 гектаров соснового бора и собственный пруд с пляжем
+              </p>
+            </article>
+            <article class="feature">
+              <div class="feature__icon" aria-hidden="true">
+                <img src="assets/images/icons/rooms-ico.svg" alt="" />
+              </div>
+              <h3 class="feature__title">Уютные номера</h3>
+              <p class="feature__text">
+                От стандартов до люксов с джакузи и собственным камином
+              </p>
+            </article>
+            <article class="feature">
+              <div class="feature__icon" aria-hidden="true">
+                <img src="assets/images/icons/restaurant-ico.svg" alt="" />
+              </div>
+              <h3 class="feature__title">Домашняя кухня</h3>
+              <p class="feature__text">
+                Ресторан с продуктами от местных фермеров и пекарен
+              </p>
+            </article>
+            <article class="feature">
+              <div class="feature__icon" aria-hidden="true">
+                <img src="assets/images/icons/yacht-ico.svg" alt="" />
+              </div>
+              <h3 class="feature__title">Активный отдых</h3>
+              <p class="feature__text">
+                Яхта, баня, беседки, прокат велосипедов и СУП-досок
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section--alt">
+        <div class="container">
+          <div class="section__header">
+            <h2 class="section__title">Популярные номера</h2>
+            <p class="section__subtitle">
+              Самые востребованные варианты размещения этого сезона
+            </p>
+          </div>
+
+          <div class="rooms-grid" data-home-rooms></div>
+
+          <div class="section__cta-wrap">
+            <a class="btn btn--primary" href="rooms.html"
+              >Смотреть все номера</a
+            >
+          </div>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container">
+          <div class="section__header">
+            <h2 class="section__title">Инфраструктура клуба</h2>
+            <p class="section__subtitle">Всё необходимое на одной территории</p>
+          </div>
+
+          <div class="infra__item">
+            <div class="infra__media">
+              <img
+                src="assets/images/infra-restaurant.webp"
+                alt="Зал ресторана с панорамными окнами"
+                loading="lazy"
+                onerror="
+                  this.onerror = null;
+                  this.src =
+                    'data:image/svg+xml;utf8,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 400 300%22%3E%3Crect width=%22400%22 height=%22300%22 fill=%22%23dde5b6%22/%3E%3Ctext x=%2250%25%22 y=%2250%25%22 font-family=%22Georgia%22 font-size=%2222%22 fill=%22%236c584c%22 text-anchor=%22middle%22 dominant-baseline=%22middle%22%3EРесторан%3C/text%3E%3C/svg%3E';
+                "
+              />
+            </div>
+            <div class="infra__content">
+              <h3 class="infra__title">Ресторан «Дубрава»</h3>
+              <p class="infra__text">
+                Авторская кухня шеф-повара Алексея Перова. Завтраки включены в
+                проживание, обед и ужин — по меню или комплекс.
+              </p>
+              <ul class="infra__list">
+                <li>Зал на 80 гостей и веранда на 40 мест</li>
+                <li>Детское меню и стульчики для малышей</li>
+                <li>Банкеты, корпоративы, свадьбы</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="infra__item infra__item--reverse">
+            <div class="infra__media">
+              <img
+                src="assets/images/infra-sauna.webp"
+                alt="Банный комплекс на берегу пруда"
+                loading="lazy"
+                onerror="
+                  this.onerror = null;
+                  this.src =
+                    'data:image/svg+xml;utf8,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 400 300%22%3E%3Crect width=%22400%22 height=%22300%22 fill=%22%23a98467%22/%3E%3Ctext x=%2250%25%22 y=%2250%25%22 font-family=%22Georgia%22 font-size=%2222%22 fill=%22white%22 text-anchor=%22middle%22 dominant-baseline=%22middle%22%3EБанный комплекс%3C/text%3E%3C/svg%3E';
+                "
+              />
+            </div>
+            <div class="infra__content">
+              <h3 class="infra__title">Банный комплекс</h3>
+              <p class="infra__text">
+                Русская баня на дровах, финская сауна и хаммам. Купель и выход к
+                пруду — для смелых.
+              </p>
+              <ul class="infra__list">
+                <li>Профессиональный банщик</li>
+                <li>Веники, чай и фруктовая тарелка</li>
+                <li>Зона отдыха с камином</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="infra__item">
+            <div class="infra__media">
+              <img
+                src="assets/images/infra-yacht.webp"
+                alt="Прогулочная яхта Millenium"
+                loading="lazy"
+                onerror="
+                  this.onerror = null;
+                  this.src =
+                    'data:image/svg+xml;utf8,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 400 300%22%3E%3Crect width=%22400%22 height=%22300%22 fill=%22%23adc178%22/%3E%3Ctext x=%2250%25%22 y=%2250%25%22 font-family=%22Georgia%22 font-size=%2222%22 fill=%22white%22 text-anchor=%22middle%22 dominant-baseline=%22middle%22%3EЯхта Millenium%3C/text%3E%3C/svg%3E';
+                "
+              />
+            </div>
+            <div class="infra__content">
+              <h3 class="infra__title">Яхта «Millenium»</h3>
+              <p class="infra__text">
+                Двухпалубная яхта с уютным салоном, баром и открытой кормой.
+                Прогулки днём и романтические вечера на закате.
+              </p>
+              <ul class="infra__list">
+                <li>До 12 гостей на борту</li>
+                <li>Капитан, стюард, кейтеринг</li>
+                <li>Свадебная фотосессия на палубе</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section--alt">
+        <div class="container">
+          <div class="section__header">
+            <h2 class="section__title">Отзывы гостей</h2>
+            <p class="section__subtitle">
+              Мнения тех, кто уже отдохнул в «Ближней Даче»
+            </p>
+          </div>
+
+          <div class="reviews">
+            <article class="review">
+              <p class="review__text">
+                Приехали с мужем на годовщину свадьбы. Номер «Сосновый» — это
+                что-то нереальное: камин, джакузи, вид на озеро. Завтрак
+                принесли прямо в номер. Спасибо за заботу!
+              </p>
+              <div class="review__author">
+                <div class="review__avatar">МК</div>
+                <div>
+                  <div class="review__name">Мария К.</div>
+                  <div class="review__date">15 апреля 2026</div>
+                </div>
+              </div>
+            </article>
+
+            <article class="review">
+              <p class="review__text">
+                Брали коттедж «Усадьба» большой компанией на 8 человек. Баня,
+                мангал, простор, тишина. Дети были в восторге от пруда и игровой
+                площадки. Обязательно вернёмся!
+              </p>
+              <div class="review__author">
+                <div class="review__avatar">АС</div>
+                <div>
+                  <div class="review__name">Алексей С.</div>
+                  <div class="review__date">3 марта 2026</div>
+                </div>
+              </div>
+            </article>
+
+            <article class="review">
+              <p class="review__text">
+                Заказывали прогулку на яхте — это лучший вечер за весь год.
+                Капитан рассказывал интересные истории, повар приготовил
+                роскошный ужин. Закат — отдельное произведение искусства.
+              </p>
+              <div class="review__author">
+                <div class="review__avatar">ЕП</div>
+                <div>
+                  <div class="review__name">Елена П.</div>
+                  <div class="review__date">28 февраля 2026</div>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="cta">
+          <h2 class="cta__title">Готовы отдохнуть от города?</h2>
+          <p class="cta__text">
+            Забронируйте номер прямо сейчас и получите скидку 10% на банный
+            комплекс
+          </p>
+          <a class="btn btn--dark" href="rooms.html">Перейти к бронированию</a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container">
+        <div class="footer__grid">
+          <div class="footer__col">
+            <a href="index.html" class="logo footer__logo">
+              <span class="logo__mark">БД</span>
+              <span class="logo__title">Ближняя Дача</span>
+            </a>
+            <p class="footer__about">
+              Загородный клуб отдыха в 30 минутах от города. Природа, комфорт и
+              сервис высокого уровня для вашей семьи и друзей.
+            </p>
+          </div>
+
+          <div class="footer__col">
+            <h3 class="footer__col-title">Меню</h3>
+            <ul class="footer__list">
+              <li><a href="index.html">Главная</a></li>
+              <li><a href="rooms.html">Номера</a></li>
+              <li><a href="services.html">Услуги</a></li>
+              <li><a href="contacts.html">Контакты</a></li>
+            </ul>
+          </div>
+
+          <div class="footer__col">
+            <h3 class="footer__col-title">Услуги</h3>
+            <ul class="footer__list">
+              <li><a href="services.html#restaurant">Ресторан</a></li>
+              <li><a href="services.html#sauna">Банный комплекс</a></li>
+              <li><a href="services.html#yacht">Яхта Millenium</a></li>
+              <li><a href="services.html#gazebos">Беседки</a></li>
+            </ul>
+          </div>
+
+          <div class="footer__col footer__col--phone">
+            <h3 class="footer__col-title">Контакты</h3>
+            <address class="footer__contact">
+              <p>г. Ростов-на-Дону, ул. Чемордачка, 4А</p>
+              <p><a href="tel:+74951234567">+7 (495) 123-45-67</a></p>
+              <p>
+                <a href="mailto:info@blizhnyaya-dacha.ru"
+                  >info@blizhnyaya-dacha.ru</a
+                >
+              </p>
+            </address>
+            <div class="footer__socials">
+              <a href="#" class="footer__social" aria-label="ВКонтакте">VK</a>
+              <a href="#" class="footer__social" aria-label="Telegram">TG</a>
+              <a href="#" class="footer__social" aria-label="WhatsApp">WA</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="footer__bottom">
+          <span
+            >© <span data-year>2026</span> ИП Андреева В. И. Все права защищены.
+          </span>
+          <span>Проект по производственной практике — Жилюк Владислав</span>
+        </div>
+      </div>
+    </footer>
+
+    <div
+      class="modal"
+      data-modal
+      aria-hidden="true"
+      role="dialog"
+      aria-labelledby="modalTitle"
+      aria-modal="true"
+    >
+      <div class="modal__overlay" data-modal-overlay></div>
+      <div class="modal__dialog" data-modal-dialog>
+        <button
+          class="modal__close"
+          type="button"
+          data-modal-close
+          aria-label="Закрыть"
+        >
+          ×
+        </button>
+        <div class="modal__image">
+          <img data-modal-img src="" alt="" />
+        </div>
+        <div class="modal__body">
+          <h3 class="modal__title" id="modalTitle" data-modal-title></h3>
+          <div class="modal__meta" data-modal-meta></div>
+          <p class="modal__desc" data-modal-desc></p>
+          <div class="modal__amenities" data-modal-amenities></div>
+
+          <form class="booking" data-booking-form novalidate>
+            <h4 class="booking__title">Бронирование</h4>
+
+            <div class="booking__row">
+              <div class="booking__field">
+                <label for="bk-checkIn">Заезд</label>
+                <input type="date" id="bk-checkIn" name="checkIn" required />
+                <span class="form__error" data-error-for="checkIn"></span>
+              </div>
+              <div class="booking__field">
+                <label for="bk-checkOut">Выезд</label>
+                <input type="date" id="bk-checkOut" name="checkOut" required />
+                <span class="form__error" data-error-for="checkOut"></span>
+              </div>
+            </div>
+
+            <div class="booking__row">
+              <div class="booking__field">
+                <label for="bk-guests">Гостей</label>
+                <input
+                  type="number"
+                  id="bk-guests"
+                  name="guests"
+                  min="1"
+                  value="1"
+                  required
+                />
+                <span class="form__error" data-error-for="guests"></span>
+              </div>
+              <div class="booking__field">
+                <label for="bk-name">Ваше имя</label>
+                <input type="text" id="bk-name" name="name" required />
+                <span class="form__error" data-error-for="name"></span>
+              </div>
+            </div>
+
+            <div class="booking__row">
+              <div class="booking__field" style="grid-column: 1 / -1">
+                <label for="bk-phone">Телефон</label>
+                <input
+                  type="tel"
+                  id="bk-phone"
+                  name="phone"
+                  placeholder="+7 (___) ___-__-__"
+                  required
+                />
+                <span class="form__error" data-error-for="phone"></span>
+              </div>
+            </div>
+
+            <div class="booking__summary" data-modal-price>
+              <div class="booking__row-summary">
+                <span>Цена за ночь:</span>
+                <span data-price-per-night>—</span>
+              </div>
+              <div class="booking__row-summary">
+                <span>Ночей:</span>
+                <span data-nights>—</span>
+              </div>
+              <div class="booking__total">
+                <span>Итого:</span>
+                <strong data-total>0 ₽</strong>
+              </div>
+            </div>
+
+            <button type="submit" class="btn btn--primary btn--block">
+              Подтвердить бронирование
+            </button>
+
+            <div class="form__success" data-booking-success></div>
+          </form>
+        </div>
+      </div>
+    </div>
+
+    <script src="js/data.js"></script>
+    <script src="js/main.js"></script>
+    <script src="js/booking.js"></script>
+    <script src="js/modal.js"></script>
+    <script src="js/rooms.js"></script>
+  </body>
+</html>

@@ -1,0 +1,499 @@
+/* ===== Catalog layout ===== */
+.catalog {
+  display: grid;
+  grid-template-columns: 280px 1fr;
+  gap: var(--space-xl);
+  align-items: start;
+}
+
+/* ===== Sidebar ===== */
+.sidebar {
+  background-color: var(--color-white);
+  border-radius: var(--radius-md);
+  padding: var(--space-lg);
+  box-shadow: 0 6px 24px var(--color-shadow);
+  position: sticky;
+  top: calc(var(--header-height) + var(--space-md));
+}
+
+.sidebar__title {
+  font-family: var(--font-heading);
+  font-size: var(--fs-lg);
+  margin-bottom: var(--space-md);
+}
+
+.filter-group {
+  margin-bottom: var(--space-lg);
+}
+
+.filter-group__title {
+  font-size: var(--fs-sm);
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  margin-bottom: var(--space-sm);
+  color: var(--color-dark);
+}
+
+.filter-option {
+  display: flex;
+  align-items: center;
+  gap: var(--space-xs);
+  padding: 0.4rem 0;
+  cursor: pointer;
+  font-size: var(--fs-sm);
+  transition: color var(--transition);
+}
+
+.filter-option:hover {
+  color: var(--color-primary);
+}
+
+/* --- Стили для чекбоксов --- */
+.filter-option input[type="checkbox"] {
+  width: 16px;
+  height: 16px;
+  accent-color: var(--color-primary);
+  cursor: pointer;
+  outline: none;
+}
+
+/* --- Кастомные стили для радиокнопок (исправление черного кольца) --- */
+.filter-option input[type="radio"] {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 16px;
+  height: 16px;
+  margin: 0;
+  cursor: pointer;
+  outline: none;
+  border-radius: 50%;
+  border: 1.5px solid var(--color-dark); /* Темная рамка в неактивном состоянии */
+  background-color: transparent;
+  padding: 3px; /* Отступ от рамки до центральной точки */
+  background-clip: content-box;
+  transition:
+    border-color var(--transition),
+    background-color var(--transition);
+}
+
+/* Состояние выбранной радиокнопки */
+.filter-option input[type="radio"]:checked {
+  border-color: var(
+    --color-dark
+  ); /* Цвет внешней рамки (можно заменить на var(--color-primary), если хотите зеленую рамку) */
+  background-color: var(
+    --color-primary
+  ); /* Цвет внутренней точки - зеленая без черного кольца */
+}
+
+.sidebar__reset {
+  width: 100%;
+  padding: 0.65rem;
+  background-color: transparent;
+  color: var(--color-dark);
+  border: 1.5px solid var(--color-dark);
+  border-radius: var(--radius-sm);
+  font-weight: 600;
+  font-size: var(--fs-sm);
+  transition:
+    background-color var(--transition),
+    color var(--transition);
+}
+
+.sidebar__reset:hover {
+  background-color: var(--color-dark);
+  color: var(--color-white);
+}
+
+/* ===== Catalog header ===== */
+.catalog__header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: var(--space-lg);
+  flex-wrap: wrap;
+  gap: var(--space-sm);
+}
+
+.catalog__count {
+  font-size: var(--fs-sm);
+  color: var(--color-dark);
+}
+
+.catalog__count strong {
+  color: var(--color-text);
+}
+
+.catalog__sort {
+  display: flex;
+  align-items: center;
+  gap: var(--space-sm);
+}
+
+.catalog__sort label {
+  font-size: var(--fs-sm);
+  color: var(--color-dark);
+}
+
+.catalog__sort select {
+  padding: 0.5rem 0.75rem;
+  border: 1.5px solid var(--color-accent-light);
+  border-radius: var(--radius-sm);
+  background-color: var(--color-white);
+  color: var(--color-text);
+  font-size: var(--fs-sm);
+  cursor: pointer;
+}
+
+.catalog__sort select:focus {
+  outline: none;
+  border-color: var(--color-primary);
+}
+
+/* ===== Room card ===== */
+.room-card {
+  background-color: var(--color-white);
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  box-shadow: 0 6px 24px var(--color-shadow);
+  display: flex;
+  flex-direction: column;
+  transition:
+    transform var(--transition),
+    box-shadow var(--transition);
+  opacity: 0;
+  animation: fadeInUp 0.5s ease forwards;
+}
+
+.room-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 16px 36px var(--color-shadow-strong);
+}
+
+.room-card__media {
+  position: relative;
+  aspect-ratio: 4 / 3;
+  overflow: hidden;
+  background-color: var(--color-accent-light);
+}
+
+.room-card__media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform var(--transition-slow);
+}
+
+.room-card:hover .room-card__media img {
+  transform: scale(1.06);
+}
+
+.room-card__badge {
+  position: absolute;
+  top: var(--space-sm);
+  left: var(--space-sm);
+  padding: 0.25rem 0.75rem;
+  background-color: var(--color-primary);
+  color: var(--color-white);
+  border-radius: var(--radius-pill);
+  font-size: var(--fs-xs);
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.room-card__badge--unavailable {
+  background-color: var(--color-dark);
+}
+
+.room-card__fav {
+  position: absolute;
+  top: var(--space-sm);
+  right: var(--space-sm);
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background-color: rgba(255, 255, 255, 0.92);
+  display: grid;
+  place-items: center;
+  font-size: 1.25rem;
+  color: var(--color-dark);
+  transition:
+    background-color var(--transition),
+    color var(--transition),
+    transform var(--transition);
+}
+
+.room-card__fav:hover {
+  transform: scale(1.1);
+}
+
+.room-card__fav--active {
+  color: var(--color-error);
+}
+
+.room-card__body {
+  padding: var(--space-lg);
+  flex-grow: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.room-card__title {
+  font-size: var(--fs-lg);
+  margin-bottom: var(--space-xs);
+}
+
+.room-card__meta {
+  display: flex;
+  gap: var(--space-md);
+  font-size: var(--fs-xs);
+  color: var(--color-dark);
+  margin-bottom: var(--space-sm);
+}
+
+.room-card__desc {
+  font-size: var(--fs-sm);
+  color: var(--color-dark);
+  margin-bottom: var(--space-md);
+  flex-grow: 1;
+}
+
+.room-card__footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: var(--space-sm);
+}
+
+.room-card__price {
+  font-family: var(--font-heading);
+  font-size: var(--fs-lg);
+  font-weight: 700;
+  color: var(--color-text);
+}
+
+.room-card__price span {
+  font-family: var(--font-body);
+  font-size: var(--fs-xs);
+  color: var(--color-dark);
+  font-weight: 400;
+}
+
+.room-card__btn {
+  padding: 0.6rem 1.2rem;
+  background-color: var(--color-primary);
+  color: var(--color-white);
+  border-radius: var(--radius-pill);
+  font-size: var(--fs-sm);
+  font-weight: 600;
+  transition: background-color var(--transition);
+}
+
+.room-card__btn:hover {
+  background-color: var(--color-dark);
+}
+
+.room-card__btn:disabled {
+  background-color: var(--color-dark);
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+/* ===== Empty state ===== */
+.catalog__empty {
+  grid-column: 1 / -1;
+  text-align: center;
+  padding: var(--space-3xl) var(--space-xl);
+  color: var(--color-dark);
+}
+
+.catalog__empty h3 {
+  font-size: var(--fs-xl);
+  margin-bottom: var(--space-sm);
+}
+
+/* ===== Loader ===== */
+.catalog__loader {
+  grid-column: 1 / -1;
+  text-align: center;
+  padding: var(--space-2xl);
+  color: var(--color-dark);
+}
+
+/* ===== Modal ===== */
+.modal {
+  position: fixed;
+  inset: 0;
+  z-index: 200;
+  display: none;
+  align-items: center;
+  justify-content: center;
+  padding: var(--space-md);
+}
+
+.modal--open {
+  display: flex;
+  animation: fadeIn 0.3s ease;
+}
+
+.modal__overlay {
+  position: absolute;
+  inset: 0;
+  background-color: rgba(108, 88, 76, 0.7);
+}
+
+.modal__dialog {
+  position: relative;
+  background-color: var(--color-white);
+  border-radius: var(--radius-lg);
+  max-width: 700px;
+  width: 100%;
+  max-height: 90vh;
+  overflow-y: auto;
+  box-shadow: 0 30px 60px rgba(0, 0, 0, 0.3);
+  animation: fadeInUp 0.4s ease;
+}
+
+.modal__close {
+  position: absolute;
+  top: 1rem;
+  right: 1rem;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background-color: var(--color-bg-light);
+  color: var(--color-text);
+  display: grid;
+  place-items: center;
+  font-size: 1.5rem;
+  z-index: 5;
+  transition: background-color var(--transition);
+}
+
+.modal__close:hover {
+  background-color: var(--color-accent-light);
+}
+
+.modal__image {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  overflow: hidden;
+  border-radius: var(--radius-lg) var(--radius-lg) 0 0;
+}
+
+.modal__image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.modal__body {
+  padding: var(--space-xl);
+}
+
+.modal__title {
+  font-size: var(--fs-xl);
+  margin-bottom: var(--space-xs);
+}
+
+.modal__meta {
+  display: flex;
+  gap: var(--space-md);
+  margin-bottom: var(--space-md);
+  font-size: var(--fs-sm);
+  color: var(--color-dark);
+  flex-wrap: wrap;
+}
+
+.modal__desc {
+  margin-bottom: var(--space-md);
+  color: var(--color-text);
+}
+
+.modal__amenities {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-xs);
+  margin-bottom: var(--space-lg);
+}
+
+.modal__amenity {
+  padding: 0.3rem 0.8rem;
+  background-color: var(--color-bg-light);
+  color: var(--color-text);
+  border-radius: var(--radius-pill);
+  font-size: var(--fs-xs);
+}
+
+.booking {
+  background-color: var(--color-bg-light);
+  border-radius: var(--radius-md);
+  padding: var(--space-lg);
+}
+
+.booking__title {
+  font-size: var(--fs-md);
+  margin-bottom: var(--space-md);
+}
+
+.booking__row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--space-md);
+  margin-bottom: var(--space-md);
+}
+
+.booking__field label {
+  display: block;
+  font-size: var(--fs-xs);
+  margin-bottom: 0.25rem;
+  color: var(--color-dark);
+  font-weight: 600;
+}
+
+.booking__field input {
+  width: 100%;
+  padding: 0.65rem 0.85rem;
+  border: 1.5px solid var(--color-accent-light);
+  background-color: var(--color-white);
+  border-radius: var(--radius-sm);
+  font-size: var(--fs-sm);
+  color: var(--color-text);
+  transition: border-color var(--transition);
+}
+
+.booking__field input:focus {
+  outline: none;
+  border-color: var(--color-primary);
+}
+
+.booking__summary {
+  background-color: var(--color-white);
+  border-radius: var(--radius-sm);
+  padding: var(--space-md);
+  margin-bottom: var(--space-md);
+}
+
+.booking__row-summary {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: var(--space-xs);
+  font-size: var(--fs-sm);
+}
+
+.booking__total {
+  display: flex;
+  justify-content: space-between;
+  padding-top: var(--space-xs);
+  border-top: 1px solid var(--color-accent-light);
+  margin-top: var(--space-xs);
+  font-weight: 700;
+  font-size: var(--fs-md);
+  color: var(--color-text);
+}
+
+.booking__total strong {
+  color: var(--color-primary);
+}

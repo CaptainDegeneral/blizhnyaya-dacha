@@ -1,0 +1,368 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Каталог номеров загородного клуба «Ближняя Дача»: стандарты, комфорт и люксы. Фильтр по категории, вместимости и цене. Онлайн-бронирование."
+    />
+    <meta name="theme-color" content="#adc178" />
+    <title>Номера и коттеджи — Ближняя Дача</title>
+
+    <link
+      rel="icon"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='20' fill='%23adc178'/%3E%3Ctext x='50' y='62' font-family='Georgia,serif' font-size='42' font-weight='700' fill='white' text-anchor='middle'%3EБД%3C/text%3E%3C/svg%3E"
+    />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Lora:wght@500;600;700&family=Montserrat:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="css/reset.css" />
+    <link rel="stylesheet" href="css/variables.css" />
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/header.css" />
+    <link rel="stylesheet" href="css/footer.css" />
+    <link rel="stylesheet" href="css/catalog.css" />
+    <link rel="stylesheet" href="css/adaptive.css" />
+  </head>
+  <body>
+    <header class="header header--over-hero">
+      <div class="container header__inner">
+        <a href="index.html" class="logo">
+          <span class="logo__mark">БД</span>
+          <span class="logo__title">
+            Ближняя Дача
+            <span class="logo__sub">Загородный клуб отдыха</span>
+          </span>
+        </a>
+
+        <nav class="nav" aria-label="Основное меню">
+          <ul class="nav__list">
+            <li><a class="nav__link" href="index.html">Главная</a></li>
+            <li><a class="nav__link" href="rooms.html">Номера</a></li>
+            <li><a class="nav__link" href="services.html">Услуги</a></li>
+            <li><a class="nav__link" href="contacts.html">Контакты</a></li>
+          </ul>
+          <a class="nav__phone" href="tel:+74951234567">+7 (495) 123-45-67</a>
+        </nav>
+
+        <button
+          class="burger"
+          type="button"
+          aria-label="Открыть меню"
+          aria-expanded="false"
+        >
+          <span class="burger__line"></span>
+          <span class="burger__line"></span>
+          <span class="burger__line"></span>
+        </button>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero hero--rooms">
+        <div class="hero__content">
+          <h1 class="hero__title">Номера и коттеджи</h1>
+          <p class="hero__subtitle">
+            10 вариантов размещения — от уютных стандартов до президентских
+            люксов и коттеджей на компанию
+          </p>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container">
+          <div class="catalog">
+            <aside class="sidebar" aria-label="Фильтры">
+              <h2 class="sidebar__title">Фильтры</h2>
+
+              <div class="filter-group">
+                <h3 class="filter-group__title">Категория</h3>
+                <label class="filter-option">
+                  <input
+                    type="radio"
+                    name="category"
+                    value="all"
+                    data-filter="category"
+                    checked
+                  />
+                  <span>Все категории</span>
+                </label>
+                <label class="filter-option">
+                  <input
+                    type="radio"
+                    name="category"
+                    value="standard"
+                    data-filter="category"
+                  />
+                  <span>Стандарт</span>
+                </label>
+                <label class="filter-option">
+                  <input
+                    type="radio"
+                    name="category"
+                    value="comfort"
+                    data-filter="category"
+                  />
+                  <span>Комфорт</span>
+                </label>
+                <label class="filter-option">
+                  <input
+                    type="radio"
+                    name="category"
+                    value="suite"
+                    data-filter="category"
+                  />
+                  <span>Люкс</span>
+                </label>
+              </div>
+
+              <div class="filter-group">
+                <h3 class="filter-group__title">Гостей</h3>
+                <label class="filter-option">
+                  <input
+                    type="radio"
+                    name="capacity"
+                    value="all"
+                    data-filter="capacity"
+                    checked
+                  />
+                  <span>Любое число</span>
+                </label>
+                <label class="filter-option">
+                  <input
+                    type="radio"
+                    name="capacity"
+                    value="2"
+                    data-filter="capacity"
+                  />
+                  <span>2 гостя</span>
+                </label>
+                <label class="filter-option">
+                  <input
+                    type="radio"
+                    name="capacity"
+                    value="4"
+                    data-filter="capacity"
+                  />
+                  <span>4 гостя</span>
+                </label>
+                <label class="filter-option">
+                  <input
+                    type="radio"
+                    name="capacity"
+                    value="6"
+                    data-filter="capacity"
+                  />
+                  <span>6 гостей</span>
+                </label>
+              </div>
+
+              <div class="filter-group">
+                <h3 class="filter-group__title">Наличие</h3>
+                <label class="filter-option">
+                  <input type="checkbox" data-filter="available" />
+                  <span>Только свободные</span>
+                </label>
+              </div>
+
+              <button type="button" class="sidebar__reset" data-reset-filters>
+                Сбросить фильтры
+              </button>
+            </aside>
+
+            <div>
+              <div class="catalog__header">
+                <div class="catalog__count" data-rooms-count>Загрузка…</div>
+                <div class="catalog__sort">
+                  <label for="sort">Сортировка:</label>
+                  <select id="sort" data-sort>
+                    <option value="default">По умолчанию</option>
+                    <option value="price-asc">Цена: по возрастанию</option>
+                    <option value="price-desc">Цена: по убыванию</option>
+                  </select>
+                </div>
+              </div>
+
+              <div class="rooms-grid" data-rooms-grid>
+                <div class="catalog__loader">Загружаем номера…</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container">
+        <div class="footer__grid">
+          <div class="footer__col">
+            <a href="index.html" class="logo footer__logo">
+              <span class="logo__mark">БД</span>
+              <span class="logo__title">Ближняя Дача</span>
+            </a>
+            <p class="footer__about">
+              Загородный клуб отдыха в 30 минутах от города. Природа, комфорт и
+              сервис высокого уровня.
+            </p>
+          </div>
+          <div class="footer__col">
+            <h3 class="footer__col-title">Меню</h3>
+            <ul class="footer__list">
+              <li><a href="index.html">Главная</a></li>
+              <li><a href="rooms.html">Номера</a></li>
+              <li><a href="services.html">Услуги</a></li>
+              <li><a href="contacts.html">Контакты</a></li>
+            </ul>
+          </div>
+          <div class="footer__col">
+            <h3 class="footer__col-title">Услуги</h3>
+            <ul class="footer__list">
+              <li><a href="services.html#restaurant">Ресторан</a></li>
+              <li><a href="services.html#sauna">Банный комплекс</a></li>
+              <li><a href="services.html#yacht">Яхта Millenium</a></li>
+              <li><a href="services.html#gazebos">Беседки</a></li>
+            </ul>
+          </div>
+          <div class="footer__col footer__col--phone">
+            <h3 class="footer__col-title">Контакты</h3>
+            <address class="footer__contact">
+              <p>г. Ростов-на-Дону, ул. Чемордачка, 4А</p>
+              <p><a href="tel:+74951234567">+7 (495) 123-45-67</a></p>
+              <p>
+                <a href="mailto:info@blizhnyaya-dacha.ru"
+                  >info@blizhnyaya-dacha.ru</a
+                >
+              </p>
+            </address>
+            <div class="footer__socials">
+              <a href="#" class="footer__social" aria-label="ВКонтакте">VK</a>
+              <a href="#" class="footer__social" aria-label="Telegram">TG</a>
+              <a href="#" class="footer__social" aria-label="WhatsApp">WA</a>
+            </div>
+          </div>
+        </div>
+        <div class="footer__bottom">
+          <span
+            >© <span data-year>2026</span> ИП Андреева В. И. Все права
+            защищены.</span
+          >
+          <span>Проект по производственной практике — Жилюк Владислав</span>
+        </div>
+      </div>
+    </footer>
+
+    <div
+      class="modal"
+      data-modal
+      aria-hidden="true"
+      role="dialog"
+      aria-labelledby="modalTitle"
+      aria-modal="true"
+    >
+      <div class="modal__overlay" data-modal-overlay></div>
+      <div class="modal__dialog" data-modal-dialog>
+        <button
+          class="modal__close"
+          type="button"
+          data-modal-close
+          aria-label="Закрыть"
+        >
+          ×
+        </button>
+        <div class="modal__image">
+          <img data-modal-img src="" alt="" />
+        </div>
+        <div class="modal__body">
+          <h3 class="modal__title" id="modalTitle" data-modal-title></h3>
+          <div class="modal__meta" data-modal-meta></div>
+          <p class="modal__desc" data-modal-desc></p>
+          <div class="modal__amenities" data-modal-amenities></div>
+
+          <form class="booking" data-booking-form novalidate>
+            <h4 class="booking__title">Бронирование</h4>
+
+            <div class="booking__row">
+              <div class="booking__field">
+                <label for="bk-checkIn">Заезд</label>
+                <input type="date" id="bk-checkIn" name="checkIn" required />
+                <span class="form__error" data-error-for="checkIn"></span>
+              </div>
+              <div class="booking__field">
+                <label for="bk-checkOut">Выезд</label>
+                <input type="date" id="bk-checkOut" name="checkOut" required />
+                <span class="form__error" data-error-for="checkOut"></span>
+              </div>
+            </div>
+
+            <div class="booking__row">
+              <div class="booking__field">
+                <label for="bk-guests">Гостей</label>
+                <input
+                  type="number"
+                  id="bk-guests"
+                  name="guests"
+                  min="1"
+                  value="1"
+                  required
+                />
+                <span class="form__error" data-error-for="guests"></span>
+              </div>
+              <div class="booking__field">
+                <label for="bk-name">Ваше имя</label>
+                <input type="text" id="bk-name" name="name" required />
+                <span class="form__error" data-error-for="name"></span>
+              </div>
+            </div>
+
+            <div class="booking__row">
+              <div class="booking__field" style="grid-column: 1 / -1">
+                <label for="bk-phone">Телефон</label>
+                <input
+                  type="tel"
+                  id="bk-phone"
+                  name="phone"
+                  placeholder="+7 (___) ___-__-__"
+                  required
+                />
+                <span class="form__error" data-error-for="phone"></span>
+              </div>
+            </div>
+
+            <div class="booking__summary" data-modal-price>
+              <div class="booking__row-summary">
+                <span>Цена за ночь:</span>
+                <span data-price-per-night>—</span>
+              </div>
+              <div class="booking__row-summary">
+                <span>Ночей:</span>
+                <span data-nights>—</span>
+              </div>
+              <div class="booking__total">
+                <span>Итого:</span>
+                <strong data-total>0 ₽</strong>
+              </div>
+            </div>
+
+            <button type="submit" class="btn btn--primary btn--block">
+              Подтвердить бронирование
+            </button>
+
+            <div class="form__success" data-booking-success></div>
+          </form>
+        </div>
+      </div>
+    </div>
+
+    <script src="js/data.js"></script>
+    <script src="js/main.js"></script>
+    <script src="js/booking.js"></script>
+    <script src="js/modal.js"></script>
+    <script src="js/rooms.js"></script>
+  </body>
+</html>

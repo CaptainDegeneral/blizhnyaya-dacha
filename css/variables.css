@@ -1,0 +1,52 @@
+:root {
+  /* ===== Colors ===== */
+  --color-bg-light: #f0ead2;
+  --color-accent-light: #dde5b6;
+  --color-primary: #adc178;
+  --color-dark: #a98467;
+  --color-text: #6c584c;
+  --color-white: #ffffff;
+
+  /* Доп. служебные оттенки на основе палитры */
+  --color-overlay: rgba(108, 88, 76, 0.55);
+  --color-shadow: rgba(108, 88, 76, 0.15);
+  --color-shadow-strong: rgba(108, 88, 76, 0.28);
+  --color-success: #6a9a3a;
+  --color-error: #b04a3a;
+
+  /* ===== Typography ===== */
+  --font-heading: "Lora", "Times New Roman", serif;
+  --font-body: "Montserrat", "Segoe UI", sans-serif;
+
+  --fs-xs: 0.8125rem; /* 13px */
+  --fs-sm: 0.9375rem; /* 15px */
+  --fs-base: 1rem; /* 16px */
+  --fs-md: 1.125rem; /* 18px */
+  --fs-lg: 1.375rem; /* 22px */
+  --fs-xl: 1.75rem; /* 28px */
+  --fs-2xl: 2.25rem; /* 36px */
+  --fs-3xl: 3rem; /* 48px */
+  --fs-hero: 3.75rem; /* 60px */
+
+  /* ===== Spacing ===== */
+  --space-xs: 0.5rem;
+  --space-sm: 0.75rem;
+  --space-md: 1rem;
+  --space-lg: 1.5rem;
+  --space-xl: 2.5rem;
+  --space-2xl: 4rem;
+  --space-3xl: 6rem;
+
+  /* ===== Layout ===== */
+  --container-max: 1280px;
+  --container-padding: 1.25rem;
+  --header-height: 80px;
+  --radius-sm: 6px;
+  --radius-md: 12px;
+  --radius-lg: 20px;
+  --radius-pill: 999px;
+
+  /* ===== Transition ===== */
+  --transition: 0.3s ease;
+  --transition-slow: 0.5s ease;
+}

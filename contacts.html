@@ -1,0 +1,274 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Контакты загородного клуба «Ближняя Дача»: адрес, телефон, email, схема проезда. Оставьте заявку через форму обратной связи."
+    />
+    <meta name="theme-color" content="#adc178" />
+    <title>Контакты — Ближняя Дача</title>
+
+    <link
+      rel="icon"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='20' fill='%23adc178'/%3E%3Ctext x='50' y='62' font-family='Georgia,serif' font-size='42' font-weight='700' fill='white' text-anchor='middle'%3EБД%3C/text%3E%3C/svg%3E"
+    />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Lora:wght@500;600;700&family=Montserrat:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="css/reset.css" />
+    <link rel="stylesheet" href="css/variables.css" />
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/header.css" />
+    <link rel="stylesheet" href="css/footer.css" />
+    <link rel="stylesheet" href="css/catalog.css" />
+    <link rel="stylesheet" href="css/adaptive.css" />
+  </head>
+  <body>
+    <header class="header header--over-hero">
+      <div class="container header__inner">
+        <a href="index.html" class="logo">
+          <span class="logo__mark">БД</span>
+          <span class="logo__title">
+            Ближняя Дача
+            <span class="logo__sub">Загородный клуб отдыха</span>
+          </span>
+        </a>
+
+        <nav class="nav" aria-label="Основное меню">
+          <ul class="nav__list">
+            <li><a class="nav__link" href="index.html">Главная</a></li>
+            <li><a class="nav__link" href="rooms.html">Номера</a></li>
+            <li><a class="nav__link" href="services.html">Услуги</a></li>
+            <li><a class="nav__link" href="contacts.html">Контакты</a></li>
+          </ul>
+          <a class="nav__phone" href="tel:+74951234567">+7 (495) 123-45-67</a>
+        </nav>
+
+        <button
+          class="burger"
+          type="button"
+          aria-label="Открыть меню"
+          aria-expanded="false"
+        >
+          <span class="burger__line"></span>
+          <span class="burger__line"></span>
+          <span class="burger__line"></span>
+        </button>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero hero--contacts">
+        <div class="hero__content">
+          <h1 class="hero__title">Контакты</h1>
+          <p class="hero__subtitle">
+            Ждём вас 7 дней в неделю. Свяжитесь с нами удобным способом
+          </p>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container">
+          <div class="contacts-grid">
+            <div class="contacts-left-col">
+              <div class="contacts-info">
+                <h2 class="section__title" style="text-align: left">
+                  Как нас найти
+                </h2>
+
+                <address>
+                  <div class="contacts-info__row">
+                    <span class="contacts-info__label">Адрес:</span>
+                    <span class="contacts-info__value"
+                      >ул. Чемордачка, 4а, Ростов-на-Дону, Ростовская обл.,
+                      Россия, 346702</span
+                    >
+                  </div>
+                  <div class="contacts-info__row">
+                    <span class="contacts-info__label">Телефон:</span>
+                    <span class="contacts-info__value"
+                      ><a href="tel:+74951234567">+7 (495) 123-45-67</a></span
+                    >
+                  </div>
+                  <div class="contacts-info__row">
+                    <span class="contacts-info__label">Email:</span>
+                    <span class="contacts-info__value"
+                      ><a href="mailto:info@blizhnyaya-dacha.ru"
+                        >info@blizhnyaya-dacha.ru</a
+                      ></span
+                    >
+                  </div>
+                  <div class="contacts-info__row">
+                    <span class="contacts-info__label">Режим:</span>
+                    <span class="contacts-info__value"
+                      >Круглосуточно, без выходных</span
+                    >
+                  </div>
+                  <div class="contacts-info__row">
+                    <span class="contacts-info__label">Реквизиты:</span>
+                    <span class="contacts-info__value"
+                      >ИП Андреева В. И.<br />ИНН 504012345678<br />ОГРНИП
+                      320500000012345</span
+                    >
+                  </div>
+                </address>
+              </div>
+
+              <div class="contacts-map">
+                <iframe
+                  src="https://yandex.ru/map-widget/v1/-/CPw1nWn2"
+                  title="Карта проезда к загородному клубу «Ближняя Дача»"
+                  allowfullscreen
+                  loading="lazy"
+                >
+                </iframe>
+              </div>
+            </div>
+
+            <form class="form" data-contact-form novalidate>
+              <h2
+                class="section__title"
+                style="
+                  text-align: left;
+                  font-size: var(--fs-xl);
+                  margin-bottom: var(--space-md);
+                "
+              >
+                Напишите нам
+              </h2>
+
+              <div class="form__group">
+                <label for="contact-name" class="form__label">Ваше имя *</label>
+                <input
+                  type="text"
+                  id="contact-name"
+                  name="name"
+                  class="form__input"
+                  required
+                />
+                <span class="form__error" data-error-for="name"></span>
+              </div>
+
+              <div class="form__group">
+                <label for="contact-phone" class="form__label">Телефон *</label>
+                <input
+                  type="tel"
+                  id="contact-phone"
+                  name="phone"
+                  class="form__input"
+                  placeholder="+7 (___) ___-__-__"
+                  required
+                />
+                <span class="form__error" data-error-for="phone"></span>
+              </div>
+
+              <div class="form__group">
+                <label for="contact-email" class="form__label">Email *</label>
+                <input
+                  type="email"
+                  id="contact-email"
+                  name="email"
+                  class="form__input"
+                  placeholder="you@example.com"
+                  required
+                />
+                <span class="form__error" data-error-for="email"></span>
+              </div>
+
+              <div class="form__group">
+                <label for="contact-message" class="form__label"
+                  >Сообщение *</label
+                >
+                <textarea
+                  id="contact-message"
+                  name="message"
+                  class="form__textarea"
+                  required
+                ></textarea>
+                <span class="form__error" data-error-for="message"></span>
+              </div>
+
+              <button type="submit" class="btn btn--primary btn--block">
+                Отправить
+              </button>
+
+              <div class="form__success" data-success>
+                ✓ Спасибо! Ваше сообщение отправлено. Мы свяжемся с вами в
+                ближайшее время.
+              </div>
+            </form>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container">
+        <div class="footer__grid">
+          <div class="footer__col">
+            <a href="index.html" class="logo footer__logo">
+              <span class="logo__mark">БД</span>
+              <span class="logo__title">Ближняя Дача</span>
+            </a>
+            <p class="footer__about">
+              Загородный клуб отдыха в 30 минутах от города. Природа, комфорт и
+              сервис высокого уровня.
+            </p>
+          </div>
+          <div class="footer__col">
+            <h3 class="footer__col-title">Меню</h3>
+            <ul class="footer__list">
+              <li><a href="index.html">Главная</a></li>
+              <li><a href="rooms.html">Номера</a></li>
+              <li><a href="services.html">Услуги</a></li>
+              <li><a href="contacts.html">Контакты</a></li>
+            </ul>
+          </div>
+          <div class="footer__col">
+            <h3 class="footer__col-title">Услуги</h3>
+            <ul class="footer__list">
+              <li><a href="services.html#restaurant">Ресторан</a></li>
+              <li><a href="services.html#sauna">Банный комплекс</a></li>
+              <li><a href="services.html#yacht">Яхта Millenium</a></li>
+              <li><a href="services.html#gazebos">Беседки</a></li>
+            </ul>
+          </div>
+          <div class="footer__col footer__col--phone">
+            <h3 class="footer__col-title">Контакты</h3>
+            <address class="footer__contact">
+              <p>г. Ростов-на-Дону, ул. Чемордачка, 4А</p>
+              <p><a href="tel:+74951234567">+7 (495) 123-45-67</a></p>
+              <p>
+                <a href="mailto:info@blizhnyaya-dacha.ru"
+                  >info@blizhnyaya-dacha.ru</a
+                >
+              </p>
+            </address>
+            <div class="footer__socials">
+              <a href="#" class="footer__social" aria-label="ВКонтакте">VK</a>
+              <a href="#" class="footer__social" aria-label="Telegram">TG</a>
+              <a href="#" class="footer__social" aria-label="WhatsApp">WA</a>
+            </div>
+          </div>
+        </div>
+        <div class="footer__bottom">
+          <span
+            >© <span data-year>2026</span> ИП Андреева В. И. Все права
+            защищены.</span
+          >
+          <span>Проект по производственной практике — Жилюк Владислав</span>
+        </div>
+      </div>
+    </footer>
+
+    <script src="js/data.js"></script>
+    <script src="js/main.js"></script>
+  </body>
+</html>

@@ -1,0 +1,407 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Услуги клуба «Ближняя Дача»: ресторан, банный комплекс, прогулки на яхте Millenium, аренда беседок и мангальных зон."
+    />
+    <meta name="theme-color" content="#adc178" />
+    <title>Услуги — Ближняя Дача</title>
+
+    <link
+      rel="icon"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='20' fill='%23adc178'/%3E%3Ctext x='50' y='62' font-family='Georgia,serif' font-size='42' font-weight='700' fill='white' text-anchor='middle'%3EБД%3C/text%3E%3C/svg%3E"
+    />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Lora:wght@500;600;700&family=Montserrat:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="css/reset.css" />
+    <link rel="stylesheet" href="css/variables.css" />
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/header.css" />
+    <link rel="stylesheet" href="css/footer.css" />
+    <link rel="stylesheet" href="css/catalog.css" />
+    <link rel="stylesheet" href="css/adaptive.css" />
+  </head>
+  <body>
+    <header class="header header--over-hero">
+      <div class="container header__inner">
+        <a href="index.html" class="logo">
+          <span class="logo__mark">БД</span>
+          <span class="logo__title">
+            Ближняя Дача
+            <span class="logo__sub">Загородный клуб отдыха</span>
+          </span>
+        </a>
+
+        <nav class="nav" aria-label="Основное меню">
+          <ul class="nav__list">
+            <li><a class="nav__link" href="index.html">Главная</a></li>
+            <li><a class="nav__link" href="rooms.html">Номера</a></li>
+            <li><a class="nav__link" href="services.html">Услуги</a></li>
+            <li><a class="nav__link" href="contacts.html">Контакты</a></li>
+          </ul>
+          <a class="nav__phone" href="tel:+74951234567">+7 (495) 123-45-67</a>
+        </nav>
+
+        <button
+          class="burger"
+          type="button"
+          aria-label="Открыть меню"
+          aria-expanded="false"
+        >
+          <span class="burger__line"></span>
+          <span class="burger__line"></span>
+          <span class="burger__line"></span>
+        </button>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero hero--services">
+        <div class="hero__content">
+          <h1 class="hero__title">Наши услуги</h1>
+          <p class="hero__subtitle">
+            Ресторан, банный комплекс, яхта и беседки — всё для незабываемого
+            отдыха
+          </p>
+        </div>
+      </section>
+
+      <section class="section" id="restaurant">
+        <div class="container">
+          <div class="service-block">
+            <div class="service-block__media">
+              <img
+                src="assets/images/infra-restaurant.webp"
+                alt="Зал ресторана «Дубрава»"
+                loading="lazy"
+                onerror="
+                  this.onerror = null;
+                  this.src =
+                    'data:image/svg+xml;utf8,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 400 300%22%3E%3Crect width=%22400%22 height=%22300%22 fill=%22%23dde5b6%22/%3E%3Ctext x=%2250%25%22 y=%2250%25%22 font-family=%22Georgia%22 font-size=%2224%22 fill=%22%236c584c%22 text-anchor=%22middle%22 dominant-baseline=%22middle%22%3EРесторан Дубрава%3C/text%3E%3C/svg%3E';
+                "
+              />
+            </div>
+            <div>
+              <h2 class="service-block__title">Ресторан «Дубрава»</h2>
+              <p class="service-block__text">
+                Авторская кухня от шеф-повара Алексея Перова. Используем только
+                свежие продукты от местных фермеров и собственной пекарни. Меню
+                обновляется по сезонам.
+              </p>
+              <p class="service-block__text">
+                Зал ресторана рассчитан на 80 гостей. Летом открыта веранда с
+                видом на сосновый бор ещё на 40 мест. Принимаем заявки на
+                банкеты, корпоративы и свадьбы.
+              </p>
+              <span class="service-block__price">Средний чек: 1 800 ₽</span>
+              <div>
+                <a class="btn btn--primary" href="contacts.html"
+                  >Забронировать стол</a
+                >
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section--alt" id="sauna">
+        <div class="container">
+          <div class="service-block service-block--reverse">
+            <div class="service-block__media">
+              <img
+                src="assets/images/infra-sauna.webp"
+                alt="Банный комплекс на берегу пруда"
+                loading="lazy"
+                onerror="
+                  this.onerror = null;
+                  this.src =
+                    'data:image/svg+xml;utf8,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 400 300%22%3E%3Crect width=%22400%22 height=%22300%22 fill=%22%23a98467%22/%3E%3Ctext x=%2250%25%22 y=%2250%25%22 font-family=%22Georgia%22 font-size=%2224%22 fill=%22white%22 text-anchor=%22middle%22 dominant-baseline=%22middle%22%3EБанный комплекс%3C/text%3E%3C/svg%3E';
+                "
+              />
+            </div>
+            <div>
+              <h2 class="service-block__title">Банный комплекс</h2>
+              <p class="service-block__text">
+                Русская баня на дровах, финская сауна и хаммам. Профессиональный
+                банщик подберёт программу: парение, веники, обливания. Купель с
+                холодной водой и выход прямо к пруду.
+              </p>
+              <p class="service-block__text">
+                Просторная зона отдыха с камином, бильярдом и панорамным
+                остеклением. В стоимость включены полотенца, простыни, травяной
+                чай и фруктовая тарелка.
+              </p>
+              <span class="service-block__price">от 2 500 ₽ / час</span>
+              <div>
+                <a class="btn btn--primary" href="contacts.html"
+                  >Забронировать баню</a
+                >
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="yacht">
+        <div class="container">
+          <div class="service-block">
+            <div class="service-block__media">
+              <img
+                src="assets/images/infra-yacht.webp"
+                alt="Яхта Millenium на причале"
+                loading="lazy"
+                onerror="
+                  this.onerror = null;
+                  this.src =
+                    'data:image/svg+xml;utf8,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 400 300%22%3E%3Crect width=%22400%22 height=%22300%22 fill=%22%23adc178%22/%3E%3Ctext x=%2250%25%22 y=%2250%25%22 font-family=%22Georgia%22 font-size=%2224%22 fill=%22white%22 text-anchor=%22middle%22 dominant-baseline=%22middle%22%3EЯхта Millenium%3C/text%3E%3C/svg%3E';
+                "
+              />
+            </div>
+            <div>
+              <h2 class="service-block__title">Яхта «Millenium»</h2>
+              <p class="service-block__text">
+                Двухпалубная яхта длиной 18 метров. На борту — уютный салон с
+                баром, открытая корма для приёмов и солнечная палуба для загара.
+                Капитан, стюард и кейтеринг от ресторана включены в стоимость.
+              </p>
+              <p class="service-block__text">
+                Идеальный формат для романтического ужина на закате, свадебной
+                фотосессии, дружеской компании или делового мероприятия. Маршрут
+                — на ваш выбор.
+              </p>
+              <span class="service-block__price"
+                >от 12 000 ₽ / час (до 12 гостей)</span
+              >
+              <div>
+                <a class="btn btn--primary" href="contacts.html"
+                  >Забронировать прогулку</a
+                >
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section--alt" id="gazebos">
+        <div class="container">
+          <div class="section__header">
+            <h2 class="section__title">Беседки и мангальные зоны</h2>
+            <p class="section__subtitle">
+              Шесть оборудованных мест для пикников и шашлыков на свежем воздухе
+            </p>
+          </div>
+
+          <div class="gazebos">
+            <article class="gazebo-card">
+              <div class="gazebo-card__media">
+                <img
+                  src="assets/images/gazebos/gazebo-1.png"
+                  alt="Беседка «Сосновая»"
+                  loading="lazy"
+                  onerror="
+                    this.onerror = null;
+                    this.src =
+                      'data:image/svg+xml;utf8,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 400 300%22%3E%3Crect width=%22400%22 height=%22300%22 fill=%22%23adc178%22/%3E%3Ctext x=%2250%25%22 y=%2250%25%22 font-family=%22Georgia%22 font-size=%2222%22 fill=%22white%22 text-anchor=%22middle%22 dominant-baseline=%22middle%22%3EСосновая%3C/text%3E%3C/svg%3E';
+                  "
+                />
+              </div>
+              <div class="gazebo-card__body">
+                <h3 class="gazebo-card__title">Беседка «Сосновая»</h3>
+                <p class="gazebo-card__text">
+                  Уютная беседка на 6 гостей с мангалом, столом и скамьями.
+                  Идеально для семейного выезда.
+                </p>
+                <div class="gazebo-card__price">1 500 ₽ / 3 часа</div>
+              </div>
+            </article>
+
+            <article class="gazebo-card">
+              <div class="gazebo-card__media">
+                <img
+                  src="assets/images/gazebos/gazebo-2.png"
+                  alt="Беседка «Берёзовая»"
+                  loading="lazy"
+                  onerror="
+                    this.onerror = null;
+                    this.src =
+                      'data:image/svg+xml;utf8,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 400 300%22%3E%3Crect width=%22400%22 height=%22300%22 fill=%22%23dde5b6%22/%3E%3Ctext x=%2250%25%22 y=%2250%25%22 font-family=%22Georgia%22 font-size=%2222%22 fill=%22%236c584c%22 text-anchor=%22middle%22 dominant-baseline=%22middle%22%3EБерёзовая%3C/text%3E%3C/svg%3E';
+                  "
+                />
+              </div>
+              <div class="gazebo-card__body">
+                <h3 class="gazebo-card__title">Беседка «Берёзовая»</h3>
+                <p class="gazebo-card__text">
+                  Светлая беседка с панорамным видом на пруд. Подходит для
+                  компании из 8 человек.
+                </p>
+                <div class="gazebo-card__price">2 000 ₽ / 3 часа</div>
+              </div>
+            </article>
+
+            <article class="gazebo-card">
+              <div class="gazebo-card__media">
+                <img
+                  src="assets/images/gazebos/gazebo-3.png"
+                  alt="Беседка «Дубовая»"
+                  loading="lazy"
+                  onerror="
+                    this.onerror = null;
+                    this.src =
+                      'data:image/svg+xml;utf8,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 400 300%22%3E%3Crect width=%22400%22 height=%22300%22 fill=%22%23a98467%22/%3E%3Ctext x=%2250%25%22 y=%2250%25%22 font-family=%22Georgia%22 font-size=%2222%22 fill=%22white%22 text-anchor=%22middle%22 dominant-baseline=%22middle%22%3EДубовая%3C/text%3E%3C/svg%3E';
+                  "
+                />
+              </div>
+              <div class="gazebo-card__body">
+                <h3 class="gazebo-card__title">Беседка «Дубовая»</h3>
+                <p class="gazebo-card__text">
+                  Большая беседка с печью-барбекю и казаном. Вмещает до 12
+                  гостей.
+                </p>
+                <div class="gazebo-card__price">2 800 ₽ / 3 часа</div>
+              </div>
+            </article>
+
+            <article class="gazebo-card">
+              <div class="gazebo-card__media">
+                <img
+                  src="assets/images/gazebos/gazebo-4.png"
+                  alt="Беседка «Лесная»"
+                  loading="lazy"
+                  onerror="
+                    this.onerror = null;
+                    this.src =
+                      'data:image/svg+xml;utf8,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 400 300%22%3E%3Crect width=%22400%22 height=%22300%22 fill=%22%236c584c%22/%3E%3Ctext x=%2250%25%22 y=%2250%25%22 font-family=%22Georgia%22 font-size=%2222%22 fill=%22white%22 text-anchor=%22middle%22 dominant-baseline=%22middle%22%3EЛесная%3C/text%3E%3C/svg%3E';
+                  "
+                />
+              </div>
+              <div class="gazebo-card__body">
+                <h3 class="gazebo-card__title">Беседка «Лесная»</h3>
+                <p class="gazebo-card__text">
+                  Уединённая беседка в глубине леса. Идеально для тихих вечеров
+                  на двоих.
+                </p>
+                <div class="gazebo-card__price">1 200 ₽ / 3 часа</div>
+              </div>
+            </article>
+
+            <article class="gazebo-card">
+              <div class="gazebo-card__media">
+                <img
+                  src="assets/images/gazebos/gazebo-5.png"
+                  alt="Беседка «Озёрная»"
+                  loading="lazy"
+                  onerror="
+                    this.onerror = null;
+                    this.src =
+                      'data:image/svg+xml;utf8,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 400 300%22%3E%3Crect width=%22400%22 height=%22300%22 fill=%22%23adc178%22/%3E%3Ctext x=%2250%25%22 y=%2250%25%22 font-family=%22Georgia%22 font-size=%2222%22 fill=%22white%22 text-anchor=%22middle%22 dominant-baseline=%22middle%22%3EОзёрная%3C/text%3E%3C/svg%3E';
+                  "
+                />
+              </div>
+              <div class="gazebo-card__body">
+                <h3 class="gazebo-card__title">Беседка «Озёрная»</h3>
+                <p class="gazebo-card__text">
+                  Просторная веранда на самом берегу пруда. Закат гарантирован.
+                </p>
+                <div class="gazebo-card__price">2 200 ₽ / 3 часа</div>
+              </div>
+            </article>
+
+            <article class="gazebo-card">
+              <div class="gazebo-card__media">
+                <img
+                  src="assets/images/gazebos/gazebo-6.png"
+                  alt="Банкетный шатёр"
+                  loading="lazy"
+                  onerror="
+                    this.onerror = null;
+                    this.src =
+                      'data:image/svg+xml;utf8,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 400 300%22%3E%3Crect width=%22400%22 height=%22300%22 fill=%22%23dde5b6%22/%3E%3Ctext x=%2250%25%22 y=%2250%25%22 font-family=%22Georgia%22 font-size=%2222%22 fill=%22%236c584c%22 text-anchor=%22middle%22 dominant-baseline=%22middle%22%3EБанкетный шатёр%3C/text%3E%3C/svg%3E';
+                  "
+                />
+              </div>
+              <div class="gazebo-card__body">
+                <h3 class="gazebo-card__title">Банкетный шатёр</h3>
+                <p class="gazebo-card__text">
+                  Шатёр на 50 гостей с обогревом и освещением. Для свадеб и
+                  корпоративов.
+                </p>
+                <div class="gazebo-card__price">от 8 000 ₽ / день</div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container">
+        <div class="footer__grid">
+          <div class="footer__col">
+            <a href="index.html" class="logo footer__logo">
+              <span class="logo__mark">БД</span>
+              <span class="logo__title">Ближняя Дача</span>
+            </a>
+            <p class="footer__about">
+              Загородный клуб отдыха в 30 минутах от города. Природа, комфорт и
+              сервис высокого уровня.
+            </p>
+          </div>
+          <div class="footer__col">
+            <h3 class="footer__col-title">Меню</h3>
+            <ul class="footer__list">
+              <li><a href="index.html">Главная</a></li>
+              <li><a href="rooms.html">Номера</a></li>
+              <li><a href="services.html">Услуги</a></li>
+              <li><a href="contacts.html">Контакты</a></li>
+            </ul>
+          </div>
+          <div class="footer__col">
+            <h3 class="footer__col-title">Услуги</h3>
+            <ul class="footer__list">
+              <li><a href="services.html#restaurant">Ресторан</a></li>
+              <li><a href="services.html#sauna">Банный комплекс</a></li>
+              <li><a href="services.html#yacht">Яхта Millenium</a></li>
+              <li><a href="services.html#gazebos">Беседки</a></li>
+            </ul>
+          </div>
+          <div class="footer__col footer__col--phone">
+            <h3 class="footer__col-title">Контакты</h3>
+            <address class="footer__contact">
+              <p>г. Ростов-на-Дону, ул. Чемордачка, 4А</p>
+              <p><a href="tel:+74951234567">+7 (495) 123-45-67</a></p>
+              <p>
+                <a href="mailto:info@blizhnyaya-dacha.ru"
+                  >info@blizhnyaya-dacha.ru</a
+                >
+              </p>
+            </address>
+            <div class="footer__socials">
+              <a href="#" class="footer__social" aria-label="ВКонтакте">VK</a>
+              <a href="#" class="footer__social" aria-label="Telegram">TG</a>
+              <a href="#" class="footer__social" aria-label="WhatsApp">WA</a>
+            </div>
+          </div>
+        </div>
+        <div class="footer__bottom">
+          <span
+            >© <span data-year>2026</span> ИП Андреева В. И. Все права
+            защищены.</span
+          >
+          <span>Проект по производственной практике — Жилюк Владислав</span>
+        </div>
+      </div>
+    </footer>
+
+    <script src="js/data.js"></script>
+    <script src="js/main.js"></script>
+  </body>
+</html>
