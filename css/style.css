@@ -525,7 +525,7 @@ h4 {
   display: grid;
   grid-template-columns: 1fr 1fr;
   gap: var(--space-2xl);
-  align-items: start;
+  align-items: stretch;
 }
 
 .contacts-info address {
@@ -568,11 +568,33 @@ h4 {
   border-radius: var(--radius-md);
   padding: var(--space-xl);
   box-shadow: 0 6px 24px var(--color-shadow);
-  min-height: 100%;
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  box-sizing: border-box;
+}
+
+.form h2 {
+  text-align: left;
+  font-size: var(--fs-xl);
+  margin-bottom: var(--space-md);
 }
 
 .form__group {
   margin-bottom: var(--space-md);
+}
+
+.form__group--grow {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  margin-bottom: var(--space-md);
+}
+
+.form__group--grow .form__textarea {
+  flex: 1;
+  resize: none;
+  min-height: 120px;
 }
 
 .form__label {
